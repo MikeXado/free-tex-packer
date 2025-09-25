@@ -27,6 +27,15 @@
     }{{^last}},{{/last}}
     {{/rects}}
   },
+"animations": {
+  {{#animations}}
+  "{{{name}}}": [
+    {{#frames}}
+    "{{{name}}}"{{^last}},{{/last}}
+    {{/frames}}
+  ]{{^last}},{{/last}}
+  {{/animations}}
+},
   "meta": {
     "app": "{{{appInfo.url}}}",
     "version": "{{appInfo.version}}",
